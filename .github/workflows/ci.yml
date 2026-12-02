@@ -1,0 +1,27 @@
+name: Build and test
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v4
+      - name: Show toolchain
+        run: xcodebuild -version
+      - name: Install remux test tools
+        run: command -v ffmpeg && command -v ffprobe || brew install ffmpeg
+      - name: Build the Mac app and CLI
+        working-directory: mac
+        run: swift build
+      - name: Test the Mac app and shared iPhone receiver
+        working-directory: mac
+        run: swift test
+      - name: Build the iPhone app without signing
+        run: |
+          xcodebuild -project ios/CableDrop.xcodeproj -scheme CableDrop \
+            -configuration Release -destination 'generic/platform=iOS' \
+            -derivedDataPath "$RUNNER_TEMP/CableDrop-iOS" CODE_SIGNING_ALLOWED=NO build

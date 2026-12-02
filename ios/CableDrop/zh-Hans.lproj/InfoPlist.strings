@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "直传";
+"CFBundleName" = "直传";
+"NSPhotoLibraryAddUsageDescription" = "允许直传将你发送的视频和图片添加到照片图库。";

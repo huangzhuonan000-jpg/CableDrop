@@ -1,0 +1,3 @@
+"CFBundleDisplayName" = "CableDrop";
+"CFBundleName" = "CableDrop";
+"NSPhotoLibraryAddUsageDescription" = "Allow CableDrop to add the photos and videos you send to your Photos library.";

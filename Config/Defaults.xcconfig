@@ -1,0 +1,2 @@
+CABLEDROP_BUNDLE_PREFIX = com.example.cabledrop
+#include? "Local.xcconfig"

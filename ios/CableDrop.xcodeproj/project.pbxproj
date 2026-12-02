@@ -1,0 +1,51 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 77;
+    objects = {
+        A00000000000000000000001 = {
+            isa = PBXProject;
+            attributes = { LastUpgradeCheck = 2720; BuildIndependentTargetsInParallel = 1; };
+            buildConfigurationList = A00000000000000000000011;
+            compatibilityVersion = "Xcode 16.0";
+            developmentRegion = en;
+            knownRegions = (en, "zh-Hans", "zh-Hant", Base,);
+            mainGroup = A00000000000000000000002;
+            productRefGroup = A00000000000000000000003;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (A00000000000000000000004,);
+        };
+        A00000000000000000000002 = { isa = PBXGroup; children = (A00000000000000000000005, A00000000000000000000006, A00000000000000000000007, A00000000000000000000003,); sourceTree = "<group>"; };
+        A00000000000000000000003 = { isa = PBXGroup; children = (A00000000000000000000008,); name = Products; sourceTree = "<group>"; };
+        A00000000000000000000004 = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A00000000000000000000012;
+            buildPhases = (A00000000000000000000009, A0000000000000000000000A, A0000000000000000000000B,);
+            buildRules = ();
+            dependencies = ();
+            fileSystemSynchronizedGroups = (A00000000000000000000005, A00000000000000000000006,);
+            name = CableDrop;
+            productName = CableDrop;
+            productReference = A00000000000000000000008;
+            productType = "com.apple.product-type.application";
+        };
+        A00000000000000000000005 = { isa = PBXFileSystemSynchronizedRootGroup; path = CableDrop; sourceTree = "<group>"; };
+        A00000000000000000000006 = { isa = PBXFileSystemSynchronizedRootGroup; path = ../mac/Sources/CableDropCore; sourceTree = "<group>"; };
+        A00000000000000000000007 = { isa = PBXGroup; children = (A0000000000000000000000C, A0000000000000000000000D,); path = Config; sourceTree = "<group>"; };
+        A00000000000000000000008 = { isa = PBXFileReference; explicitFileType = wrapper.application; path = CableDrop.app; sourceTree = BUILT_PRODUCTS_DIR; };
+        A00000000000000000000009 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        A0000000000000000000000A = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        A0000000000000000000000B = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        A0000000000000000000000C = { isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = CableDrop.xcconfig; sourceTree = "<group>"; };
+        A0000000000000000000000D = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+        A00000000000000000000011 = { isa = XCConfigurationList; buildConfigurations = (A00000000000000000000013, A00000000000000000000014,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        A00000000000000000000012 = { isa = XCConfigurationList; buildConfigurations = (A00000000000000000000015, A00000000000000000000016,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        A00000000000000000000013 = { isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_MODULES = YES; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+        A00000000000000000000014 = { isa = XCBuildConfiguration; buildSettings = { CLANG_ENABLE_MODULES = YES; SWIFT_OPTIMIZATION_LEVEL = "-O"; }; name = Release; };
+        A00000000000000000000015 = { isa = XCBuildConfiguration; baseConfigurationReference = A0000000000000000000000C; buildSettings = {}; name = Debug; };
+        A00000000000000000000016 = { isa = XCBuildConfiguration; baseConfigurationReference = A0000000000000000000000C; buildSettings = {}; name = Release; };
+    };
+    rootObject = A00000000000000000000001;
+}
