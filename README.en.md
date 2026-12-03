@@ -2,6 +2,18 @@
 
 Send videos and photos from your Mac straight into your iPhone’s Photos library — over a USB cable. No Wi-Fi, no cloud. [中文指南](README.md)
 
+[![Download source](https://img.shields.io/badge/Download-Source%20ZIP-0071E3?style=for-the-badge&logo=github)](https://github.com/huangzhuonan000-jpg/CableDrop/archive/refs/heads/main.zip) [![CI](https://github.com/huangzhuonan000-jpg/CableDrop/actions/workflows/ci.yml/badge.svg)](https://github.com/huangzhuonan000-jpg/CableDrop/actions/workflows/ci.yml)
+
+> **Why is there no ready-made installer?** An iPhone app installed outside the App Store must be signed with your own Apple ID. CableDrop ships as source with one-click scripts instead: just double-click, no coding, about 10 minutes.
+
+## Quick start in 3 steps
+
+1. **Prepare:** Install Xcode on your Mac and sign in with your Apple ID (a free account works). Download the source with the button above and unzip it.
+2. **Install on iPhone:** Connect and unlock your iPhone, then double-click `setup.command` and `install-iphone.command` in the `scripts` folder. On the phone, trust your developer account in **Settings › General › VPN & Device Management**.
+3. **Start sending:** Double-click `build-mac.command`, open **CableDrop.app** in `dist`, and drag a video onto the menu bar icon. It appears in **Photos › Recently Saved** on your iPhone.
+
+Stuck? See the detailed [installation steps](#installation-and-first-transfer) and the [FAQ](#frequently-asked-questions).
+
 ## Screenshots
 
 <img src="docs/images/mac-dark-en.png" width="315" alt="Dark Mac panel sending Demo Motion.mp4 to an iPhone, with progress, speed and time remaining"> <img src="docs/images/iphone-en.png" width="200" alt="iPhone simulator waiting for the Mac with two demo files in its recent history">

@@ -4,6 +4,18 @@ CableDrop is a Mac menu bar app that sends videos and photos straight to your iP
 
 一根数据线，把 Mac 上的视频和图片直接送进 iPhone 相册。
 
+[![下载最新源码](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD-%E6%9C%80%E6%96%B0%E6%BA%90%E7%A0%81%20ZIP-0071E3?style=for-the-badge&logo=github)](https://github.com/huangzhuonan000-jpg/CableDrop/archive/refs/heads/main.zip) [![CI](https://github.com/huangzhuonan000-jpg/CableDrop/actions/workflows/ci.yml/badge.svg)](https://github.com/huangzhuonan000-jpg/CableDrop/actions/workflows/ci.yml)
+
+> **为什么没有现成的安装包？** 不通过 App Store 的 iPhone App，必须用你自己的 Apple ID 签名才能装到手机上。所以 CableDrop 提供源码和一键脚本，全程双击即可，不用写代码，约 10 分钟。
+
+## 3 步快速上手
+
+1. **准备**：在 Mac 上安装 Xcode 并登录你的 Apple ID（免费账号即可），点上方按钮下载源码并解压。
+2. **装到 iPhone**：用数据线连上 iPhone 并解锁，依次双击 `scripts` 里的 `setup.command` 和 `install-iphone.command`；然后在手机的 **设置 › 通用 › VPN 与设备管理** 里信任自己的开发者账户。
+3. **开始传**：双击 `build-mac.command`，打开 `dist` 里的 **CableDrop.app**，把视频拖到菜单栏图标上，在 iPhone 的 **照片 › 最近存储** 里就能看到。
+
+遇到问题，看下面的[详细安装步骤](#安装与首次使用)和[常见问题](#常见问题)。
+
 ## 截图
 
 <img src="docs/images/mac-light-zh.png" width="315" alt="浅色 Mac 面板正在向 iPhone 发送 Demo Motion.mp4，显示进度、速度和剩余时间"> <img src="docs/images/iphone-zh.png" width="200" alt="iPhone 接收页显示已存入照片，以及两条演示记录">
